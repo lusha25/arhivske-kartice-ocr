@@ -1,0 +1,160 @@
+{
+  "modeli\\trocr-base-handwritten": {
+    "skupina": "vse",
+    "CER": 1.4729064039408868,
+    "WER": 1.6545454545454545,
+    "stevilo_primerov": 30,
+    "napacni_primeri": [
+      {
+        "slika": "slike\\u00108.jpg",
+        "pravilno": "SK 19.2.",
+        "prepoznano": "SK 192."
+      },
+      {
+        "slika": "slike\\u00109.jpg",
+        "pravilno": "aa 13/3",
+        "prepoznano": "soon , 1.3/2 ."
+      },
+      {
+        "slika": "slike\\u00110.jpg",
+        "pravilno": "Dalje",
+        "prepoznano": "BOLD 70-"
+      },
+      {
+        "slika": "slike\\u00112.jpg",
+        "pravilno": "SK 9.4.",
+        "prepoznano": "SK.19.49."
+      },
+      {
+        "slika": "slike\\u00113.jpg",
+        "pravilno": "aa 11/6",
+        "prepoznano": "over 1/ b."
+      },
+      {
+        "slika": "slike\\u00114.jpg",
+        "pravilno": "SK 20/11",
+        "prepoznano": "SK 20(2M.000"
+      },
+      {
+        "slika": "slike\\u00115.jpg",
+        "pravilno": "aa 26/11",
+        "prepoznano": "10,00025000"
+      },
+      {
+        "slika": "slike\\u00121.jpg",
+        "pravilno": "1987",
+        "prepoznano": "\" MISS MISSED TO .S.S.S.S.S.S.S.S.S."
+      },
+      {
+        "slika": "slike\\u00122.jpg",
+        "pravilno": "aa 20/1",
+        "prepoznano": "Porterhill # RECORDS"
+      },
+      {
+        "slika": "slike\\u00128.jpg",
+        "pravilno": "SK 9/11",
+        "prepoznano": "SK 9111"
+      },
+      {
+        "slika": "slike\\u00129.jpg",
+        "pravilno": "Reš 15/11",
+        "prepoznano": "ther 15/M"
+      },
+      {
+        "slika": "slike\\u00136.jpg",
+        "pravilno": "SK 29/8",
+        "prepoznano": "SK. 2973"
+      },
+      {
+        "slika": "slike\\u00137.jpg",
+        "pravilno": "1991",
+        "prepoznano": "\" Never . \" I ... . \""
+      },
+      {
+        "slika": "slike\\u00138.jpg",
+        "pravilno": "Reš 8/1",
+        "prepoznano": "nes . 81 )"
+      },
+      {
+        "slika": "slike\\u00144.jpg",
+        "pravilno": "SK 21 /5",
+        "prepoznano": "\" six \" 22/75. The New York Times"
+      },
+      {
+        "slika": "slike\\u00145.jpg",
+        "pravilno": "SK 9/11",
+        "prepoznano": "SKGIM."
+      },
+      {
+        "slika": "slike\\u00146.jpg",
+        "pravilno": "1994",
+        "prepoznano": "\" Say's"
+      },
+      {
+        "slika": "slike\\u00147.jpg",
+        "pravilno": "Reš 23 /12",
+        "prepoznano": "Russell's life ."
+      },
+      {
+        "slika": "slike\\u00151.jpg",
+        "pravilno": "SK 23/4",
+        "prepoznano": "SK 2374"
+      },
+      {
+        "slika": "slike\\u00152.jpg",
+        "pravilno": "SK 10/6",
+        "prepoznano": "six lots ."
+      },
+      {
+        "slika": "slike\\u00153.jpg",
+        "pravilno": "Reš 19/1",
+        "prepoznano": "Des 1971"
+      },
+      {
+        "slika": "slike\\u00159.jpg",
+        "pravilno": "Sk 9/12",
+        "prepoznano": "SK 9172"
+      },
+      {
+        "slika": "slike\\u00160.jpg",
+        "pravilno": "Reš 14/12",
+        "prepoznano": "Res. 14 ( 1/2.000"
+      },
+      {
+        "slika": "slike\\u00167.jpg",
+        "pravilno": "SK 23/12",
+        "prepoznano": "SKENN AZVIA . \" INDICT"
+      },
+      {
+        "slika": "slike\\u00175.jpg",
+        "pravilno": "SK 1/7",
+        "prepoznano": "SK 197"
+      },
+      {
+        "slika": "slike\\u00176.jpg",
+        "pravilno": "SK 14/9",
+        "prepoznano": "cic lump"
+      },
+      {
+        "slika": "slike\\u00177.jpg",
+        "pravilno": "1993",
+        "prepoznano": "\" Hipps . \""
+      },
+      {
+        "slika": "slike\\u00178.jpg",
+        "pravilno": "Reš 17/2",
+        "prepoznano": "Hels , 1712 -"
+      },
+      {
+        "slika": "slike\\u00184.jpg",
+        "pravilno": "1991",
+        "prepoznano": "49 9A."
+      },
+      {
+        "slika": "slike\\u00186.jpg",
+        "pravilno": "1992",
+        "prepoznano": "-th generation of the COVID 19"
+      }
+    ]
+  }
+}

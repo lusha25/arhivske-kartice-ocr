@@ -1,0 +1,36 @@
+{
+  "modeli\\trocr-base-handwritten": {
+    "skupina": "test",
+    "obrezi": false,
+    "CER": 2.5757575757575757,
+    "WER": 2.111111111111111,
+    "stevilo_primerov": 5,
+    "napacni_primeri": [
+      {
+        "slika": "slike\\u00167.jpg",
+        "pravilno": "SK 23/12",
+        "prepoznano": "\" SKILL \" 23VA.S.P.P.P.P.P."
+      },
+      {
+        "slika": "slike\\u00175.jpg",
+        "pravilno": "SK 1/7",
+        "prepoznano": "\" SK H.Z \" \" ..."
+      },
+      {
+        "slika": "slike\\u00176.jpg",
+        "pravilno": "SK 14/9",
+        "prepoznano": "Oak jump .000,000"
+      },
+      {
+        "slika": "slike\\u00177.jpg",
+        "pravilno": "1993",
+        "prepoznano": "\" Hippie's \""
+      },
+      {
+        "slika": "slike\\u00178.jpg",
+        "pravilno": "Reš 17/2",
+        "prepoznano": "Media's Atlas of America"
+      }
+    ]
+  }
+}

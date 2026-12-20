@@ -1,0 +1,35 @@
+{
+  "modeli\\trocr-base-handwritten": {
+    "skupina": "test",
+    "CER": 1.393939393939394,
+    "WER": 1.7777777777777777,
+    "stevilo_primerov": 5,
+    "napacni_primeri": [
+      {
+        "slika": "slike\\u00167.jpg",
+        "pravilno": "SK 23/12",
+        "prepoznano": "SKENN AZVIA . \" INDICT"
+      },
+      {
+        "slika": "slike\\u00175.jpg",
+        "pravilno": "SK 1/7",
+        "prepoznano": "SK 197"
+      },
+      {
+        "slika": "slike\\u00176.jpg",
+        "pravilno": "SK 14/9",
+        "prepoznano": "cic lump"
+      },
+      {
+        "slika": "slike\\u00177.jpg",
+        "pravilno": "1993",
+        "prepoznano": "\" Hipps . \""
+      },
+      {
+        "slika": "slike\\u00178.jpg",
+        "pravilno": "Reš 17/2",
+        "prepoznano": "Hels , 1712 -"
+      }
+    ]
+  }
+}

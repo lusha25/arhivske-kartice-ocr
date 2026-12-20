@@ -1,0 +1,19 @@
+{
+  "kartica": "Primer kartoteke.jpg",
+  "vrstaZadeve": "stvarna zadeva",
+  "meje": {
+    "zgoraj": 367,
+    "spodaj": 804,
+    "crteVrstic": [
+      367,
+      440,
+      513,
+      586,
+      658,
+      731,
+      804
+    ]
+  },
+  "izseki": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\izseki\\Primer kartoteke",
+  "tesseract": {}
+}

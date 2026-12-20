@@ -1,0 +1,160 @@
+{
+  "modeli\\trocr-base-handwritten": {
+    "skupina": "vse",
+    "CER": 2.9261083743842367,
+    "WER": 2.890909090909091,
+    "stevilo_primerov": 30,
+    "napacni_primeri": [
+      {
+        "slika": "slike\\u00108.jpg",
+        "pravilno": "SK 19.2.",
+        "prepoznano": "ask \" 20.2\"000 \" \" ..."
+      },
+      {
+        "slika": "slike\\u00109.jpg",
+        "pravilno": "aa 13/3",
+        "prepoznano": "maritzta 1982"
+      },
+      {
+        "slika": "slike\\u00110.jpg",
+        "pravilno": "Dalje",
+        "prepoznano": "DALFET \""
+      },
+      {
+        "slika": "slike\\u00112.jpg",
+        "pravilno": "SK 9.4.",
+        "prepoznano": "\" SK. \" 19.40 . \" ... . \""
+      },
+      {
+        "slika": "slike\\u00113.jpg",
+        "pravilno": "aa 11/6",
+        "prepoznano": "\" Alex III born October 21 1951 to July 21 1951"
+      },
+      {
+        "slika": "slike\\u00114.jpg",
+        "pravilno": "SK 20/11",
+        "prepoznano": "SK 22MIN. \""
+      },
+      {
+        "slika": "slike\\u00115.jpg",
+        "pravilno": "aa 26/11",
+        "prepoznano": "so still ."
+      },
+      {
+        "slika": "slike\\u00121.jpg",
+        "pravilno": "1987",
+        "prepoznano": "# that it was not yet"
+      },
+      {
+        "slika": "slike\\u00122.jpg",
+        "pravilno": "aa 20/1",
+        "prepoznano": "# available at the time of the time of the time"
+      },
+      {
+        "slika": "slike\\u00128.jpg",
+        "pravilno": "SK 9/11",
+        "prepoznano": "\" SK 9/11 0.000"
+      },
+      {
+        "slika": "slike\\u00129.jpg",
+        "pravilno": "Reš 15/11",
+        "prepoznano": "ther IAM.000000000000000"
+      },
+      {
+        "slika": "slike\\u00136.jpg",
+        "pravilno": "SK 29/8",
+        "prepoznano": "\" Siri 298'8.000 \""
+      },
+      {
+        "slika": "slike\\u00137.jpg",
+        "pravilno": "1991",
+        "prepoznano": "\" They will join the first time to"
+      },
+      {
+        "slika": "slike\\u00138.jpg",
+        "pravilno": "Reš 8/1",
+        "prepoznano": "\" Deachimann i ,"
+      },
+      {
+        "slika": "slike\\u00144.jpg",
+        "pravilno": "SK 21 /5",
+        "prepoznano": "' six \" 22 75. \" ... . \" I'll . \""
+      },
+      {
+        "slika": "slike\\u00145.jpg",
+        "pravilno": "SK 9/11",
+        "prepoznano": "\"SKI GTA."
+      },
+      {
+        "slika": "slike\\u00146.jpg",
+        "pravilno": "1994",
+        "prepoznano": "\" things to find a lot of the"
+      },
+      {
+        "slika": "slike\\u00147.jpg",
+        "pravilno": "Reš 23 /12",
+        "prepoznano": "Buddleshire . \" A.C."
+      },
+      {
+        "slika": "slike\\u00151.jpg",
+        "pravilno": "SK 23/4",
+        "prepoznano": "\" see 23/4.000000000"
+      },
+      {
+        "slika": "slike\\u00152.jpg",
+        "pravilno": "SK 10/6",
+        "prepoznano": "\" SKI LOVE ."
+      },
+      {
+        "slika": "slike\\u00153.jpg",
+        "pravilno": "Reš 19/1",
+        "prepoznano": "\" NEW YORK - NEW YORK ."
+      },
+      {
+        "slika": "slike\\u00159.jpg",
+        "pravilno": "Sk 9/12",
+        "prepoznano": "\" six quiz # \""
+      },
+      {
+        "slika": "slike\\u00160.jpg",
+        "pravilno": "Reš 14/12",
+        "prepoznano": "\" Resirable to the"
+      },
+      {
+        "slika": "slike\\u00167.jpg",
+        "pravilno": "SK 23/12",
+        "prepoznano": "\" SKILL \" 23VA.S.P.P.P.P.P."
+      },
+      {
+        "slika": "slike\\u00175.jpg",
+        "pravilno": "SK 1/7",
+        "prepoznano": "\" SK H.Z \" \" ..."
+      },
+      {
+        "slika": "slike\\u00176.jpg",
+        "pravilno": "SK 14/9",
+        "prepoznano": "Oak jump .000,000"
+      },
+      {
+        "slika": "slike\\u00177.jpg",
+        "pravilno": "1993",
+        "prepoznano": "\" Hippie's \""
+      },
+      {
+        "slika": "slike\\u00178.jpg",
+        "pravilno": "Reš 17/2",
+        "prepoznano": "Media's Atlas of America"
+      },
+      {
+        "slika": "slike\\u00184.jpg",
+        "pravilno": "1991",
+        "prepoznano": "\" THE FIRST \" LASTY . \" NEW YORK and others"
+      },
+      {
+        "slika": "slike\\u00186.jpg",
+        "pravilno": "1992",
+        "prepoznano": "\" THE MANUALITY OF THE Government of America"
+      }
+    ]
+  }
+}

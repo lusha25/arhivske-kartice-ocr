@@ -1,0 +1,76 @@
+{
+  "model": "trocr-arhiv-5",
+  "zacetni_model": "trocr-arhiv-2",
+  "epohe": 10,
+  "batch": 4,
+  "lr": 2e-05,
+  "obrezi": true,
+  "augmentacija": true,
+  "samo_preverjeno": false,
+  "najboljsa_epoha": 5,
+  "izbira_epohe": "cer",
+  "najboljsi_eval_loss": 0.4570976495742798,
+  "najboljsi_eval_cer": 0.12162162162162163,
+  "potek": [
+    {
+      "epoha": 1,
+      "train_loss": 0.7177731650216239,
+      "eval_loss": 0.463629812002182,
+      "eval_cer": 0.2702702702702703
+    },
+    {
+      "epoha": 2,
+      "train_loss": 0.36423138209751676,
+      "eval_loss": 0.596712589263916,
+      "eval_cer": 0.21621621621621623
+    },
+    {
+      "epoha": 3,
+      "train_loss": 0.1847040823527745,
+      "eval_loss": 0.6534712910652161,
+      "eval_cer": 0.22972972972972974
+    },
+    {
+      "epoha": 4,
+      "train_loss": 0.05437999538012913,
+      "eval_loss": 0.5256763100624084,
+      "eval_cer": 0.13513513513513514
+    },
+    {
+      "epoha": 5,
+      "train_loss": 0.05351907440594265,
+      "eval_loss": 0.4570976495742798,
+      "eval_cer": 0.12162162162162163
+    },
+    {
+      "epoha": 6,
+      "train_loss": 0.005309657858950751,
+      "eval_loss": 0.5542330145835876,
+      "eval_cer": 0.12162162162162163
+    },
+    {
+      "epoha": 7,
+      "train_loss": 0.009410560131072998,
+      "eval_loss": 0.5571621060371399,
+      "eval_cer": 0.12162162162162163
+    },
+    {
+      "epoha": 8,
+      "train_loss": 0.011827860559735979,
+      "eval_loss": 0.6320154666900635,
+      "eval_cer": 0.13513513513513514
+    },
+    {
+      "epoha": 9,
+      "train_loss": 0.0012522552694593156,
+      "eval_loss": 0.6349099278450012,
+      "eval_cer": 0.13513513513513514
+    },
+    {
+      "epoha": 10,
+      "train_loss": 0.000635223596223763,
+      "eval_loss": 0.6250806450843811,
+      "eval_cer": 0.13513513513513514
+    }
+  ]
+}

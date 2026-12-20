@@ -1,0 +1,19 @@
+{
+  "kartica": "403.31.jpg",
+  "vrstaZadeve": "osebna zadeva",
+  "meje": {
+    "zgoraj": 487,
+    "spodaj": 886,
+    "crteVrstic": [
+      487,
+      554,
+      620,
+      686,
+      753,
+      820,
+      886
+    ]
+  },
+  "izseki": "rezultati\\kartice\\403.31",
+  "tesseract": {}
+}

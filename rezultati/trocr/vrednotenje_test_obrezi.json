@@ -1,0 +1,283 @@
+{
+  "modeli\\trocr-arhiv-2": {
+    "skupina": "test",
+    "obrezi": true,
+    "CER": 0.2857142857142857,
+    "WER": 0.5555555555555556,
+    "stevilo_primerov": 20,
+    "napacni_primeri": [
+      {
+        "slika": "slike\\u00167.jpg",
+        "pravilno": "SK 23/12",
+        "prepoznano": "SK 23 /2"
+      },
+      {
+        "slika": "slike\\u00175.jpg",
+        "pravilno": "SK 1/7",
+        "prepoznano": "SK 14/"
+      },
+      {
+        "slika": "slike\\u00176.jpg",
+        "pravilno": "SK 14/9",
+        "prepoznano": "SK 19/P"
+      },
+      {
+        "slika": "slike\\u00178.jpg",
+        "pravilno": "Reš 17/2",
+        "prepoznano": "Reš 19/2"
+      },
+      {
+        "slika": "slike\\u00192.jpg",
+        "pravilno": "SK 12.3.",
+        "prepoznano": "SK 12/6."
+      },
+      {
+        "slika": "slike\\u00193.jpg",
+        "pravilno": "SK 22/4",
+        "prepoznano": "SK 23/4"
+      },
+      {
+        "slika": "slike\\u00194.jpg",
+        "pravilno": "aa 28/9",
+        "prepoznano": "SK 10/6"
+      },
+      {
+        "slika": "slike\\u00196.jpg",
+        "pravilno": "Reš 6/3",
+        "prepoznano": "aa 6/6"
+      },
+      {
+        "slika": "slike\\u00200.jpg",
+        "pravilno": "Reš 6/1",
+        "prepoznano": "SK 6/1"
+      },
+      {
+        "slika": "slike\\u00201.jpg",
+        "pravilno": "1993",
+        "prepoznano": "SK 9/6"
+      },
+      {
+        "slika": "slike\\u00207.jpg",
+        "pravilno": "1993",
+        "prepoznano": "1991"
+      },
+      {
+        "slika": "slike\\u00214.jpg",
+        "pravilno": "Reš 12/3",
+        "prepoznano": "aa 20/1"
+      },
+      {
+        "slika": "slike\\u00219.jpg",
+        "pravilno": "SK 27.5.",
+        "prepoznano": "SK 27.5"
+      },
+      {
+        "slika": "slike\\u00231.jpg",
+        "pravilno": "Sk 2/2",
+        "prepoznano": "SK 2/2"
+      },
+      {
+        "slika": "slike\\u00235.jpg",
+        "pravilno": "aa 18/3",
+        "prepoznano": "aa 13/6"
+      }
+    ]
+  },
+  "modeli\\trocr-arhiv-4": {
+    "skupina": "test",
+    "obrezi": true,
+    "CER": 0.15789473684210525,
+    "WER": 0.3611111111111111,
+    "stevilo_primerov": 20,
+    "napacni_primeri": [
+      {
+        "slika": "slike\\u00175.jpg",
+        "pravilno": "SK 1/7",
+        "prepoznano": "SK 11/7"
+      },
+      {
+        "slika": "slike\\u00176.jpg",
+        "pravilno": "SK 14/9",
+        "prepoznano": "SK 19/P"
+      },
+      {
+        "slika": "slike\\u00192.jpg",
+        "pravilno": "SK 12.3.",
+        "prepoznano": "SK 12/3"
+      },
+      {
+        "slika": "slike\\u00194.jpg",
+        "pravilno": "aa 28/9",
+        "prepoznano": "Reš 11/10"
+      },
+      {
+        "slika": "slike\\u00207.jpg",
+        "pravilno": "1993",
+        "prepoznano": "1992"
+      },
+      {
+        "slika": "slike\\u00208.jpg",
+        "pravilno": "Reš 14/1",
+        "prepoznano": "Reš 11/1"
+      },
+      {
+        "slika": "slike\\u00214.jpg",
+        "pravilno": "Reš 12/3",
+        "prepoznano": "Reš 2/3"
+      },
+      {
+        "slika": "slike\\u00219.jpg",
+        "pravilno": "SK 27.5.",
+        "prepoznano": "SK 27.5"
+      },
+      {
+        "slika": "slike\\u00225.jpg",
+        "pravilno": "SK 25.4.",
+        "prepoznano": "SK 25.1"
+      },
+      {
+        "slika": "slike\\u00231.jpg",
+        "pravilno": "Sk 2/2",
+        "prepoznano": "SK 21/2"
+      },
+      {
+        "slika": "slike\\u00235.jpg",
+        "pravilno": "aa 18/3",
+        "prepoznano": "aa 13/3"
+      }
+    ]
+  },
+  "modeli\\trocr-arhiv-5": {
+    "skupina": "test",
+    "obrezi": true,
+    "CER": 0.19548872180451127,
+    "WER": 0.3888888888888889,
+    "stevilo_primerov": 20,
+    "napacni_primeri": [
+      {
+        "slika": "slike\\u00176.jpg",
+        "pravilno": "SK 14/9",
+        "prepoznano": "Reš 19/P"
+      },
+      {
+        "slika": "slike\\u00178.jpg",
+        "pravilno": "Reš 17/2",
+        "prepoznano": "Reš 19/7"
+      },
+      {
+        "slika": "slike\\u00193.jpg",
+        "pravilno": "SK 22/4",
+        "prepoznano": "SK 23/4"
+      },
+      {
+        "slika": "slike\\u00194.jpg",
+        "pravilno": "aa 28/9",
+        "prepoznano": "Reš 31/10"
+      },
+      {
+        "slika": "slike\\u00207.jpg",
+        "pravilno": "1993",
+        "prepoznano": "1991"
+      },
+      {
+        "slika": "slike\\u00208.jpg",
+        "pravilno": "Reš 14/1",
+        "prepoznano": "Reš 11/1"
+      },
+      {
+        "slika": "slike\\u00219.jpg",
+        "pravilno": "SK 27.5.",
+        "prepoznano": "SK 27.5"
+      },
+      {
+        "slika": "slike\\u00225.jpg",
+        "pravilno": "SK 25.4.",
+        "prepoznano": "SK 21/4"
+      },
+      {
+        "slika": "slike\\u00226.jpg",
+        "pravilno": "aa 16/6",
+        "prepoznano": "SK 16/6"
+      },
+      {
+        "slika": "slike\\u00231.jpg",
+        "pravilno": "Sk 2/2",
+        "prepoznano": "SK 21/2"
+      },
+      {
+        "slika": "slike\\u00235.jpg",
+        "pravilno": "aa 18/3",
+        "prepoznano": "aa 13/3"
+      }
+    ]
+  },
+  "modeli\\trocr-arhiv-6": {
+    "skupina": "test",
+    "obrezi": true,
+    "CER": 0.18045112781954886,
+    "WER": 0.3888888888888889,
+    "stevilo_primerov": 20,
+    "napacni_primeri": [
+      {
+        "slika": "slike\\u00167.jpg",
+        "pravilno": "SK 23/12",
+        "prepoznano": "SK 23/13"
+      },
+      {
+        "slika": "slike\\u00175.jpg",
+        "pravilno": "SK 1/7",
+        "prepoznano": "SK 11/7"
+      },
+      {
+        "slika": "slike\\u00176.jpg",
+        "pravilno": "SK 14/9",
+        "prepoznano": "SK 19/9"
+      },
+      {
+        "slika": "slike\\u00178.jpg",
+        "pravilno": "Reš 17/2",
+        "prepoznano": "Reš 19/5"
+      },
+      {
+        "slika": "slike\\u00194.jpg",
+        "pravilno": "aa 28/9",
+        "prepoznano": "Reš 20/10"
+      },
+      {
+        "slika": "slike\\u00207.jpg",
+        "pravilno": "1993",
+        "prepoznano": "1992"
+      },
+      {
+        "slika": "slike\\u00208.jpg",
+        "pravilno": "Reš 14/1",
+        "prepoznano": "Reš 14/11"
+      },
+      {
+        "slika": "slike\\u00214.jpg",
+        "pravilno": "Reš 12/3",
+        "prepoznano": "Reš 20/3"
+      },
+      {
+        "slika": "slike\\u00225.jpg",
+        "pravilno": "SK 25.4.",
+        "prepoznano": "SK 25/1"
+      },
+      {
+        "slika": "slike\\u00226.jpg",
+        "pravilno": "aa 16/6",
+        "prepoznano": "Reš 16/6"
+      },
+      {
+        "slika": "slike\\u00231.jpg",
+        "pravilno": "Sk 2/2",
+        "prepoznano": "SK 21/2"
+      },
+      {
+        "slika": "slike\\u00235.jpg",
+        "pravilno": "aa 18/3",
+        "prepoznano": "aa 13/3"
+      }
+    ]
+  }
+}

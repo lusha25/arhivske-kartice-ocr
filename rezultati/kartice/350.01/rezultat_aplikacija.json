@@ -1,0 +1,57 @@
+{
+  "kartica": "350.01.jpg",
+  "vrstaZadeve": "stvarna zadeva",
+  "izseki": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\350.01",
+  "model": "trocr-arhiv-2",
+  "glava": {
+    "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\350.01\\glava.jpg",
+    "levo": "gv\n390\n1/86",
+    "desno": "Problematika aktivnosti sklada\nstavbnih zemljišč pri naročanju\nin izdelavi izvedbenih prostor-\nskih .ktov",
+    "napaka": ""
+  },
+  "vrstice": [
+    {
+      "stevilka": 1,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\350.01\\binarizirano\\vrstica_01.jpg",
+      "prazna": false,
+      "besedilo": "SK 19.2.",
+      "tesseract": "SE 192..."
+    },
+    {
+      "stevilka": 2,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\350.01\\binarizirano\\vrstica_02.jpg",
+      "prazna": false,
+      "besedilo": "SK 27/5",
+      "tesseract": "SK. ŽI/A"
+    },
+    {
+      "stevilka": 3,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\350.01\\binarizirano\\vrstica_03.jpg",
+      "prazna": false,
+      "besedilo": "aa 20/6",
+      "tesseract": ""
+    },
+    {
+      "stevilka": 4,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\350.01\\binarizirano\\vrstica_04.jpg",
+      "prazna": true,
+      "besedilo": "",
+      "tesseract": ""
+    },
+    {
+      "stevilka": 5,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\350.01\\binarizirano\\vrstica_05.jpg",
+      "prazna": true,
+      "besedilo": "",
+      "tesseract": ""
+    },
+    {
+      "stevilka": 6,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\350.01\\binarizirano\\vrstica_06.jpg",
+      "prazna": true,
+      "besedilo": "",
+      "tesseract": ""
+    }
+  ],
+  "napake": []
+}

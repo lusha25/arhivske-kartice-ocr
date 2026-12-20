@@ -1,0 +1,53 @@
+{
+  "kartica": "Primer kartoteke.jpg",
+  "vrstaZadeve": "stvarna zadeva",
+  "izseki": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\izseki\\Primer kartoteke",
+  "model": "trocr-arhiv-2",
+  "glava": {
+    "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\izseki\\Primer kartoteke\\glava.jpg",
+    "levo": "",
+    "desno": "",
+    "napaka": "tesseract is not installed or it's not in your PATH. See README file for more information."
+  },
+  "vrstice": [
+    {
+      "stevilka": 1,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\izseki\\Primer kartoteke\\binarizirano\\vrstica_01.jpg",
+      "prazna": false,
+      "besedilo": "SK 12/6."
+    },
+    {
+      "stevilka": 2,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\izseki\\Primer kartoteke\\binarizirano\\vrstica_02.jpg",
+      "prazna": false,
+      "besedilo": "SK 23/4"
+    },
+    {
+      "stevilka": 3,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\izseki\\Primer kartoteke\\binarizirano\\vrstica_03.jpg",
+      "prazna": false,
+      "besedilo": "SK 10/6"
+    },
+    {
+      "stevilka": 4,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\izseki\\Primer kartoteke\\binarizirano\\vrstica_04.jpg",
+      "prazna": true,
+      "besedilo": ""
+    },
+    {
+      "stevilka": 5,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\izseki\\Primer kartoteke\\binarizirano\\vrstica_05.jpg",
+      "prazna": true,
+      "besedilo": ""
+    },
+    {
+      "stevilka": 6,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\izseki\\Primer kartoteke\\binarizirano\\vrstica_06.jpg",
+      "prazna": true,
+      "besedilo": ""
+    }
+  ],
+  "napake": [
+    "Tesseract: tesseract is not installed or it's not in your PATH. See README file for more information."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "kartica": "021.11.jpg",
+  "vrstaZadeve": "stvarna zadeva",
+  "izseki": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\021.11",
+  "model": "trocr-arhiv-2",
+  "glava": {
+    "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\021.11\\glava.jpg",
+    "levo": ". o2l\n1/88",
+    "desno": "Poročilo o delu sklada\nstavbnih zemljišč za leto 1987",
+    "napaka": ""
+  },
+  "vrstice": [
+    {
+      "stevilka": 1,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\021.11\\binarizirano\\vrstica_01.jpg",
+      "prazna": false,
+      "besedilo": "SK 20/1",
+      "tesseract": "SK . 20/l"
+    },
+    {
+      "stevilka": 2,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\021.11\\binarizirano\\vrstica_02.jpg",
+      "prazna": false,
+      "besedilo": "Dalje",
+      "tesseract": "£l aja;"
+    },
+    {
+      "stevilka": 3,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\021.11\\binarizirano\\vrstica_03.jpg",
+      "prazna": false,
+      "besedilo": "aa 11/2",
+      "tesseract": "| o dal)"
+    },
+    {
+      "stevilka": 4,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\021.11\\binarizirano\\vrstica_04.jpg",
+      "prazna": false,
+      "besedilo": "aa 6/4",
+      "tesseract": "Mm 6/4"
+    },
+    {
+      "stevilka": 5,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\021.11\\binarizirano\\vrstica_05.jpg",
+      "prazna": false,
+      "besedilo": "SK 17.",
+      "tesseract": "MAy ib,"
+    },
+    {
+      "stevilka": 6,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\021.11\\binarizirano\\vrstica_06.jpg",
+      "prazna": false,
+      "besedilo": "aa 3/5",
+      "tesseract": ""
+    }
+  ],
+  "napake": []
+}

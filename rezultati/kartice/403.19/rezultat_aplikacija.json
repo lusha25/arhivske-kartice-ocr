@@ -1,0 +1,57 @@
+{
+  "kartica": "403.19.jpg",
+  "vrstaZadeve": "osebna zadeva",
+  "izseki": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\403.19",
+  "model": "trocr-arhiv-2",
+  "glava": {
+    "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\403.19\\glava.jpg",
+    "levo": "ho3\n43/92\n6  B.l2«",
+    "desno": "ZVEZA PRIJATELJEV MLADINE\n\nNOVA GORICA kaja\n\nbožično novoletno praznovanje\notrok .",
+    "napaka": ""
+  },
+  "vrstice": [
+    {
+      "stevilka": 1,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\403.19\\binarizirano\\vrstica_01.jpg",
+      "prazna": false,
+      "besedilo": "SK 9/6",
+      "tesseract": ""
+    },
+    {
+      "stevilka": 2,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\403.19\\binarizirano\\vrstica_02.jpg",
+      "prazna": false,
+      "besedilo": "SK 6/1",
+      "tesseract": ""
+    },
+    {
+      "stevilka": 3,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\403.19\\binarizirano\\vrstica_03.jpg",
+      "prazna": true,
+      "besedilo": "",
+      "tesseract": ""
+    },
+    {
+      "stevilka": 4,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\403.19\\binarizirano\\vrstica_04.jpg",
+      "prazna": true,
+      "besedilo": "",
+      "tesseract": ""
+    },
+    {
+      "stevilka": 5,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\403.19\\binarizirano\\vrstica_05.jpg",
+      "prazna": false,
+      "besedilo": " 9/9",
+      "tesseract": "9"
+    },
+    {
+      "stevilka": 6,
+      "slika": "C:\\Users\\lukad\\Desktop\\claude prog\\seminarska\\rezultati\\kartice\\403.19\\binarizirano\\vrstica_06.jpg",
+      "prazna": false,
+      "besedilo": "Reš 23 /8",
+      "tesseract": "bo o 1 2 3 4 5 6 7 6 9 8 0 1 2 3 4 5 6 7 B 9"
+    }
+  ],
+  "napake": []
+}

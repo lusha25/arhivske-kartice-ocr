@@ -1,0 +1,242 @@
+[
+  {
+    "predobdelava": "siva",
+    "povecava": 2,
+    "psm": 4,
+    "CER": 0.3323,
+    "WER": 0.8029,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "otsu",
+    "povecava": 2,
+    "psm": 4,
+    "CER": 0.3441,
+    "WER": 0.8467,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "siva",
+    "povecava": 1,
+    "psm": 4,
+    "CER": 0.3517,
+    "WER": 0.8613,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "siva",
+    "povecava": 2,
+    "psm": 11,
+    "CER": 0.356,
+    "WER": 0.8613,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "otsu",
+    "povecava": 2,
+    "psm": 11,
+    "CER": 0.356,
+    "WER": 0.8759,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag200",
+    "povecava": 2,
+    "psm": 4,
+    "CER": 0.3571,
+    "WER": 0.854,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag200",
+    "povecava": 2,
+    "psm": 11,
+    "CER": 0.3571,
+    "WER": 0.8613,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "otsu",
+    "povecava": 1,
+    "psm": 4,
+    "CER": 0.3657,
+    "WER": 0.8686,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag200",
+    "povecava": 1,
+    "psm": 11,
+    "CER": 0.3711,
+    "WER": 0.9343,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag200",
+    "povecava": 1,
+    "psm": 4,
+    "CER": 0.3883,
+    "WER": 0.927,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "siva",
+    "povecava": 2,
+    "psm": 6,
+    "CER": 0.3927,
+    "WER": 0.9781,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag200",
+    "povecava": 2,
+    "psm": 6,
+    "CER": 0.3981,
+    "WER": 0.9635,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "siva",
+    "povecava": 1,
+    "psm": 11,
+    "CER": 0.3991,
+    "WER": 0.7883,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "otsu",
+    "povecava": 1,
+    "psm": 11,
+    "CER": 0.4056,
+    "WER": 0.854,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "otsu",
+    "povecava": 2,
+    "psm": 6,
+    "CER": 0.4078,
+    "WER": 1.0365,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "otsu",
+    "povecava": 1,
+    "psm": 6,
+    "CER": 0.411,
+    "WER": 0.9854,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "siva",
+    "povecava": 1,
+    "psm": 6,
+    "CER": 0.4196,
+    "WER": 0.9854,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag200",
+    "povecava": 1,
+    "psm": 6,
+    "CER": 0.4218,
+    "WER": 0.9197,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag150",
+    "povecava": 1,
+    "psm": 6,
+    "CER": 0.4574,
+    "WER": 1.0,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "adaptivno",
+    "povecava": 1,
+    "psm": 4,
+    "CER": 0.48,
+    "WER": 1.1898,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "adaptivno",
+    "povecava": 1,
+    "psm": 11,
+    "CER": 0.493,
+    "WER": 1.2847,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag150",
+    "povecava": 1,
+    "psm": 4,
+    "CER": 0.5135,
+    "WER": 1.0292,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag150",
+    "povecava": 1,
+    "psm": 11,
+    "CER": 0.5847,
+    "WER": 1.4818,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "adaptivno",
+    "povecava": 1,
+    "psm": 6,
+    "CER": 0.6224,
+    "WER": 1.5839,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "adaptivno",
+    "povecava": 2,
+    "psm": 11,
+    "CER": 0.6861,
+    "WER": 1.7153,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "adaptivno",
+    "povecava": 2,
+    "psm": 4,
+    "CER": 0.7044,
+    "WER": 1.7518,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "adaptivno",
+    "povecava": 2,
+    "psm": 6,
+    "CER": 0.712,
+    "WER": 1.8102,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag150",
+    "povecava": 2,
+    "psm": 6,
+    "CER": 0.7195,
+    "WER": 1.6715,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag150",
+    "povecava": 2,
+    "psm": 4,
+    "CER": 0.7972,
+    "WER": 1.9489,
+    "izrezov": 22
+  },
+  {
+    "predobdelava": "prag150",
+    "povecava": 2,
+    "psm": 11,
+    "CER": 0.8425,
+    "WER": 2.2044,
+    "izrezov": 22
+  }
+]

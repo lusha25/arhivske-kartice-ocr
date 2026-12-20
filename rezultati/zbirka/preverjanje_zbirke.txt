@@ -1,0 +1,20 @@
+Vseh zapisov v evidenci: 285
+Uporabnih zapisov (slika + prepis + skupina): 88
+
+Zapisov po skupinah:
+  train        56   kartic: 27
+  validation   12   kartic: 5
+  test         20   kartic: 10
+
+Manjkajoče slike: 0
+Kartice v več skupinah (NE sme biti): 0
+
+Dvomljivi prepisi (preglej ročno):
+  slike\u00136.jpg       'SK 29/8'        nepreverjeno
+  (1 zapisov)
+
+Podvojene slike: 0
+
+Vrste prepisov: SK=33, aa=8, Reš=28, letnica=15
+
+Zapisano: train.csv, validation.csv, test.csv (v mapi ucenje)

@@ -1,0 +1,18 @@
+.venv/
+hf_cache/
+modeli/
+# profesoričine skenirane kartice (velike); za oddajo zadošča ucenje/slike. Odstrani to vrstico, če jih želiš v repozitoriju.
+/kartice/
+__pycache__/
+bin/
+obj/
+.vs/
+_za_brisanje/
+torchinductor_*/
+rezultati/ucenje/_trainer/
+# slike izrezov se ustvarijo sproti, JSON rezultati ostanejo
+rezultati/kartice/*/*.jpg
+rezultati/kartice/*/*.png
+rezultati/kartice/*/vrstice/
+rezultati/kartice/*/binarizirano/
+rezultati/tesseract/izrezi/

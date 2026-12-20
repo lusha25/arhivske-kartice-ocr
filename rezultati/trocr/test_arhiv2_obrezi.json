@@ -1,0 +1,30 @@
+{
+  "modeli\\trocr-arhiv-2": {
+    "skupina": "test",
+    "CER": 0.21212121212121213,
+    "WER": 0.5555555555555556,
+    "stevilo_primerov": 5,
+    "napacni_primeri": [
+      {
+        "slika": "slike\\u00167.jpg",
+        "pravilno": "SK 23/12",
+        "prepoznano": "SK 23 /2"
+      },
+      {
+        "slika": "slike\\u00175.jpg",
+        "pravilno": "SK 1/7",
+        "prepoznano": "SK 14/"
+      },
+      {
+        "slika": "slike\\u00176.jpg",
+        "pravilno": "SK 14/9",
+        "prepoznano": "SK 19/P"
+      },
+      {
+        "slika": "slike\\u00178.jpg",
+        "pravilno": "Reš 17/2",
+        "prepoznano": "Reš 19/2"
+      }
+    ]
+  }
+}

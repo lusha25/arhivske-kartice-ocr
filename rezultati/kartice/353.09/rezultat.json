@@ -1,0 +1,19 @@
+{
+  "kartica": "353.09.jpg",
+  "vrstaZadeve": "stvarna zadeva",
+  "meje": {
+    "zgoraj": 380,
+    "spodaj": 804,
+    "crteVrstic": [
+      380,
+      450,
+      519,
+      591,
+      660,
+      731,
+      804
+    ]
+  },
+  "izseki": "rezultati\\kartice\\353.09",
+  "tesseract": {}
+}

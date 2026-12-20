@@ -1,0 +1,100 @@
+<UserControl x:Class="ArhivskeKartice.OznacevanjeTab"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="320" />
+            <ColumnDefinition Width="10" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- levo: začetna mapa in seznam vrstic -->
+        <Grid Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0" Orientation="Horizontal">
+                <Button x:Name="btnMapa" Content="Izberi začetno mapo…" Padding="10,5" Click="btnMapa_Click" />
+                <Button x:Name="btnOsvezi" Content="Osveži" Padding="10,5" Margin="8,0,0,0" Click="btnOsvezi_Click" />
+            </StackPanel>
+
+            <WrapPanel Grid.Row="1" Margin="0,8,0,0">
+                <TextBlock Text="Podmape:" VerticalAlignment="Center" Margin="0,0,6,0" />
+                <ComboBox x:Name="cmbVir" Width="120" SelectionChanged="cmbVir_SelectionChanged">
+                    <ComboBoxItem Content="binarizirano" IsSelected="True" />
+                    <ComboBoxItem Content="vrstice" />
+                </ComboBox>
+                <CheckBox x:Name="chkNeoznacene" Content="Samo neoznačene" VerticalAlignment="Center"
+                          Margin="12,0,0,0" Click="chkNeoznacene_Click" />
+            </WrapPanel>
+
+            <TextBlock x:Name="txtMapa" Grid.Row="2" Margin="0,8,0,6" TextWrapping="Wrap" Foreground="Gray"
+                       Text="Izberi začetno mapo (npr. izseki ali D:\Arhiv NG). Aplikacija sama poišče vse podmape »binarizirano« (ali »vrstice«) in njihove slike." />
+
+            <ListBox x:Name="lstVrstice" Grid.Row="3" SelectionChanged="lstVrstice_SelectionChanged"
+                     ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal" Margin="2">
+                            <TextBlock Text="{Binding Naslov}" Width="190" />
+                            <TextBlock Text="{Binding Oznaka}" Foreground="DarkGreen" />
+                        </StackPanel>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+
+            <TextBlock x:Name="txtStatistika" Grid.Row="4" Margin="0,8,0,0" TextWrapping="Wrap" Foreground="Gray" />
+        </Grid>
+
+        <!-- desno: slika in obrazec -->
+        <Grid Grid.Column="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <TextBlock x:Name="txtKartica" Grid.Row="0" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,6"
+                       Text="Označevanje vrstic" />
+
+            <Border Grid.Row="1" BorderBrush="LightGray" BorderThickness="1" Background="White">
+                <Image x:Name="imgVrstica" Stretch="Uniform" Margin="6" />
+            </Border>
+
+            <StackPanel Grid.Row="2" Margin="0,10,0,0">
+                <TextBlock Text="Pravilni prepis (natanko tako, kot je na sliki; brez presledka pred /)" />
+                <TextBox x:Name="txtPrepis" FontSize="20" Margin="0,3,0,8" KeyDown="txtPrepis_KeyDown" />
+
+                <WrapPanel>
+                    <TextBlock Text="Skupina:" VerticalAlignment="Center" Margin="0,0,6,0" />
+                    <ComboBox x:Name="cmbSkupina" Width="130" VerticalAlignment="Center">
+                        <ComboBoxItem Content="Ni določeno" />
+                        <ComboBoxItem Content="train" />
+                        <ComboBoxItem Content="validation" />
+                        <ComboBoxItem Content="test" />
+                        <ComboBoxItem Content="izključi" />
+                    </ComboBox>
+                    <CheckBox x:Name="chkPreverjen" Content="Prepis je preverjen" VerticalAlignment="Center"
+                              Margin="16,0,0,0" />
+                    <TextBlock Text="Opombe:" VerticalAlignment="Center" Margin="16,0,6,0" />
+                    <TextBox x:Name="txtOpombe" Width="220" VerticalAlignment="Center" />
+                </WrapPanel>
+
+                <TextBlock x:Name="txtNasvet" Margin="0,8,0,0" Foreground="DarkOrange" TextWrapping="Wrap" />
+
+                <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                    <Button x:Name="btnNazaj" Content="◀ Nazaj" Padding="14,6" Click="btnNazaj_Click" />
+                    <Button x:Name="btnShrani" Content="Shrani in naprej ▶ (Enter)" Padding="14,6" Margin="8,0,0,0"
+                            FontWeight="SemiBold" Click="btnShrani_Click" />
+                    <Button x:Name="btnOdpriCsv" Content="Odpri mapo ucenje" Padding="14,6" Margin="16,0,0,0"
+                            Click="btnOdpriMapo_Click" />
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>
