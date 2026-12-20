@@ -1,9 +1,9 @@
 ﻿id;slika;kartica;izvorna_pot;prepis;status;skupina;opombe
-167;slike\u00167.jpg;403.11;D:\Arhiv NG\ZaVaje\403.11\binarizirano\vrstica_01.jpg;SK 23/12;preverjeno;test;
-175;slike\u00175.jpg;403.13;D:\Arhiv NG\ZaVaje\403.13\binarizirano\vrstica_01.jpg;SK 1/7;preverjeno;test;
-176;slike\u00176.jpg;403.13;D:\Arhiv NG\ZaVaje\403.13\binarizirano\vrstica_02.jpg;SK 14/9;preverjeno;test;
-177;slike\u00177.jpg;403.13;D:\Arhiv NG\ZaVaje\403.13\binarizirano\vrstica_03.jpg;1993;preverjeno;test;
-178;slike\u00178.jpg;403.13;D:\Arhiv NG\ZaVaje\403.13\binarizirano\vrstica_04.jpg;Reš 17/2;preverjeno;test;
+167;slike\u00167.jpg;403.11;rezultati\kartice\403.11\binarizirano\vrstica_01.jpg;SK 23/12;preverjeno;test;
+175;slike\u00175.jpg;403.13;rezultati\kartice\403.13\binarizirano\vrstica_01.jpg;SK 1/7;preverjeno;test;
+176;slike\u00176.jpg;403.13;rezultati\kartice\403.13\binarizirano\vrstica_02.jpg;SK 14/9;preverjeno;test;
+177;slike\u00177.jpg;403.13;rezultati\kartice\403.13\binarizirano\vrstica_03.jpg;1993;preverjeno;test;
+178;slike\u00178.jpg;403.13;rezultati\kartice\403.13\binarizirano\vrstica_04.jpg;Reš 17/2;preverjeno;test;
 192;slike\u00192.jpg;Primer kartoteke;C:\Users\lukad\Desktop\claude prog\seminarska\rezultati\kartice\Primer kartoteke\binarizirano\vrstica_01.jpg;SK 12.3.;preverjeno;test;
 193;slike\u00193.jpg;Primer kartoteke;C:\Users\lukad\Desktop\claude prog\seminarska\rezultati\kartice\Primer kartoteke\binarizirano\vrstica_02.jpg;SK 22/4;preverjeno;test;
 194;slike\u00194.jpg;Primer kartoteke;C:\Users\lukad\Desktop\claude prog\seminarska\rezultati\kartice\Primer kartoteke\binarizirano\vrstica_03.jpg;aa 28/9;preverjeno;test;
