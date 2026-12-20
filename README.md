@@ -40,7 +40,7 @@ Tesseract (UB Mannheim, 64 bit) namesti v `C:\Program Files\Tesseract-OCR` in oz
 2. **Preverjanje zbirke:** `python python\preveri_zbirko.py --ustvari-csv` (manjkajoče slike, kartice v več skupinah, dvomljivi prepisi; zapiše tudi train/validation/test.csv).
 3. **Izhodišče (prednaučeni model, test):** `python python\test_trocr.py --modeli modeli\trocr-base-handwritten --obrezi`
 4. **Učenje:** `python python\ucenje_trocr.py --epohe 15 --batch 4 --lr 3e-5 --obrezi --augmentacija` (nov model se samodejno imenuje `trocr-arhiv-N`; drugo ime z `--izhod`)
-5. **Preizkus po učenju (test skupina, ločena od učnih):** `python python\test_trocr.py --modeli modeli\trocr-base-handwritten modeli\trocr-arhiv-3 --obrezi`
+5. **Preizkus po učenju (test skupina, ločena od učnih):** `python python\test_trocr.py --modeli modeli\trocr-base-handwritten modeli\trocr-arhiv-4 --obrezi`
 6. **Izboljšanje:** dodaj označene vrstice, kjer model dela napake, uči znova (naslednji `trocr-arhiv-N`), preizkusi na isti testni skupini.
 7. **Tesseract (tipkano besedilo):**
    - `python python\tesseract_poskusi.py --pripravi --karte "pot\do\kartic"` pripravi predlog `referenca\tipkano.csv`; popravi ga ročno.
@@ -54,12 +54,3 @@ Koraki 2, 3, 5 (z obstoječim modelom), 7 in 8 so zbrani v `zazeni_vse.bat`.
 
 ## Dokumentacija (točke 1-8 iz navodil)
 Vse je v [DOKUMENTACIJA.md](DOKUMENTACIJA.md): opis problema in tehnologij, arhitektura (C# kliče Python, JSON na stdout), obdelava slik, modeli (Tesseract, TrOCR), učna množica in poskusi, rezultati CER/WER, primerjava in analiza napak, kritična ocena.
-
-## Kontrolni seznam oddaje (GitHub)
-- [ ] izvorna koda C# (`csharp\`) in Python (`python\`)
-- [ ] navodila za model (`prenesi_model.py`); učenega modela ne dodajaj, če je prevelik (okoli 1,3 GB)
-- [ ] učna množica: `ucenje\slike`, `evidenca.csv`, `train.csv`, `validation.csv`, `test.csv`
-- [ ] referenčni prepisi (`referenca\`)
-- [ ] rezultati v JSON (`rezultati\`)
-- [x] dokumentacija (`DOKUMENTACIJA.md`)
-- [ ] aplikacija deluje na novi, nevidni kartici
